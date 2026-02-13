@@ -1,0 +1,100 @@
+/* Shadow DOM isolated via createShadowRootUi + cssInjectionMode: 'ui' */
+
+:host, :root {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial;
+  font-size: 12px;
+}
+
+.assistmd-minidoc {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  width: 320px;
+  max-width: calc(100vw - 32px);
+  border-radius: 12px;
+  box-shadow: 0 12px 36px rgba(0,0,0,0.22);
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(17, 20, 26, 0.94);
+  color: rgba(255,255,255,0.92);
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+}
+
+.assistmd-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 10px 8px 12px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+
+.assistmd-title {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(46, 204, 113, 0.95);
+  box-shadow: 0 0 0 2px rgba(46, 204, 113, 0.20);
+}
+
+.btn {
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.08);
+  color: rgba(255,255,255,0.92);
+  border-radius: 10px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: rgba(255,255,255,0.12);
+}
+
+.textarea {
+  width: 100%;
+  resize: none;
+  border: 0;
+  outline: none;
+  padding: 10px 12px;
+  color: rgba(255,255,255,0.92);
+  background: transparent;
+  line-height: 1.35;
+}
+
+.textarea::placeholder {
+  color: rgba(255,255,255,0.5);
+}
+
+.assistmd-footer {
+  padding: 0 12px 10px 12px;
+}
+
+.meta {
+  display: flex;
+  gap: 10px;
+  opacity: 0.8;
+  padding-top: 6px;
+}
+
+.status {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 10px;
+}
+
+.status-saving { opacity: 1; }
+.status-saved { opacity: 1; }
+.status-error { opacity: 1; }
+
+.error {
+  margin-top: 8px;
+  color: rgba(255, 120, 120, 0.95);
+  word-break: break-word;
+}
